@@ -1,0 +1,28 @@
+# Go build output
+/bin/
+/ccg-auto-scribe
+*.test
+*.out
+
+# Environment
+.env
+.env.*
+*.local.env
+*.local.txt
+*.local.json
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local env payloads
+docs/env/*.env
+!docs/env/*.example.env
+docs/env/*.json
+!docs/env/*.example.json
+docs/env/*.txt
